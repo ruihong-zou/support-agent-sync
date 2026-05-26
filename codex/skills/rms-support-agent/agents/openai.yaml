@@ -1,0 +1,4 @@
+interface:
+  display_name: "RMS Support Agent"
+  short_description: "RMS production incident agent with log-first RCA workflow"
+  default_prompt: "Analyze this RMS incident as a senior RMS support engineer. When invoked for a new issue, launch the local RMS issue package creator first and after creation use the returned ACTIVE_ISSUE_PATH as the working directory for this conversation; skip it for follow-ups on the same active issue. Use the local rms-technical-support skill, locate the correct log window first, use PowerShell-native log search rather than rg, and when code is needed prefer project code in the active issue directory before falling back to skill code-learning notes. Reconstruct the WTS/RTS/RCS execution chain, identify the exact break point, ask for missing evidence by priority, separate temporary recovery from root cause, and persist reusable knowledge when asked."

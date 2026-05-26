@@ -1,0 +1,6 @@
+﻿# Issue Meta
+
+- Project label: XX_XXXXXXXXX
+- Issue input: XXXXXXXXXXXX_PXXXXXXXXX
+- Issue folder: XX_XXXXXXXXX_XXXXXXXXXXXX_PXXXXXXXXX
+- Created at: 2026-04-30 18:32:00

@@ -1,0 +1,13 @@
+﻿.DS_Store
+._*
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.zip
+*.7z
+*.rar
+*.lock
+__pycache__/
+.venv/
+node_modules/

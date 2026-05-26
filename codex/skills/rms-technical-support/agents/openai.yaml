@@ -1,0 +1,4 @@
+interface:
+  display_name: "RMS Technical Support"
+  short_description: "RMS robot issue troubleshooting"
+  default_prompt: "Investigate this RMS execution issue, identify the exact break point in the chain, and provide recovery plus long-term fixes."
